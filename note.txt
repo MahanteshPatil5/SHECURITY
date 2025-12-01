@@ -1,0 +1,12 @@
+in backend (cd backend)
+
+(Activate this venv) venv\Scripts\activate
+
+(run this) python app.py
+(then u will get a link in so run that backend is working)
+
+for frontend open new terminal
+cd frontend 
+npm install
+npm run dev
+npm start
